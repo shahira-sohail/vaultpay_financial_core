@@ -1,0 +1,146 @@
+.dashboard-shell {
+  min-height: 100vh;
+  background: #f5f7f7;
+}
+
+.topbar {
+  height: 76px;
+  padding: 0 6%;
+  background: #fff;
+  border-bottom: 1px solid #e8eded;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.topbar-brand,
+.topbar-user {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.topbar-brand {
+  font-size: 19px;
+  font-weight: 800;
+  color: #163b39;
+}
+
+.topbar-logo {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  background: #e2f4f1;
+  color: #137e74;
+  border-radius: 9px;
+}
+
+.topbar-divider,
+.topbar-section {
+  color: #a0aaaa;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.user-avatar {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #dff1ed;
+  color: #137e74;
+  font-weight: 750;
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 12px;
+}
+
+.user-details span {
+  color: #83908f;
+  font-size: 10px;
+  letter-spacing: .7px;
+}
+
+.logout-button {
+  border: 0;
+  background: transparent;
+  color: #657473;
+  padding: 9px;
+  cursor: pointer;
+  border-radius: 7px;
+}
+
+.logout-button:hover {
+  background: #f0f4f3;
+  color: #b33a3a;
+}
+
+.dashboard-content {
+  width: min(1180px, 90%);
+  margin: 0 auto;
+  padding: 54px 0 70px;
+  min-height: calc(100vh - 132px);
+}
+
+.dashboard-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 34px;
+}
+
+.dashboard-heading h1 {
+  margin: 9px 0 7px;
+  font-size: 34px;
+  letter-spacing: -1.3px;
+  color: #183b39;
+}
+
+.dashboard-heading p {
+  color: #7d8989;
+  font-size: 14px;
+}
+
+.dashboard-footer {
+  min-height: 56px;
+  border-top: 1px solid #e7eded;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #899594;
+  font-size: 11px;
+}
+
+@media (max-width: 600px) {
+  .topbar {
+    padding: 0 5%;
+  }
+
+  .topbar-section,
+  .topbar-divider,
+  .user-details {
+    display: none;
+  }
+
+  .dashboard-content {
+    width: 90%;
+    padding-top: 35px;
+  }
+
+  .dashboard-heading h1 {
+    font-size: 28px;
+  }
+
+  .dashboard-footer {
+    padding: 0 5%;
+    gap: 10px;
+    font-size: 10px;
+  }
+}
