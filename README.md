@@ -10,7 +10,7 @@
 
 | Component | Deployment |
 |---|---|
-| Frontend | [VaultPay Web Application](https://vaultpayfinancialcorefrontend.vercel.app) |
+| Frontend | [VaultPay Web Application](https://vaultpayfrontend.vercel.app/) |
 | Backend API | [VaultPay Backend](https://vaultpay-financial-core-backend.onrender.com/) |
 | Source Code | [GitHub Repository](https://github.com/shahira-sohail/vaultpay_financial_core) |
 
@@ -378,7 +378,7 @@ VITE_API_URL=https://vaultpay-financial-core-backend.onrender.com/api
 
 Deployment URL:
 
-https://vaultpayfinancialcorefrontend.vercel.app/
+https://vaultpayfrontend.vercel.app/
 
 Ensure the backend `CLIENT_URL` matches the deployed frontend origin.
 
